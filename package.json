@@ -1,0 +1,8 @@
+{
+ "name":"everydoor",
+ "private":true,
+ "type":"module",
+ "engines":{"node":">=24"},
+ "scripts":{"guest":"node tools/guest.mjs","dev":"node dev.mjs","qa":"node tests/browser.cjs","build":"node build.mjs","connected":"node connected.mjs","test":"node build.mjs && node --test tests/*.test.ts"},
+ "dependencies":{"@aws-amplifygen3/backend-client-js":"1.0.0","esbuild":"0.28.2"}
+}

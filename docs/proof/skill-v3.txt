@@ -1,0 +1,18 @@
+EveryDoor | Windows checks | 27 December 2026
+Sanitized observations. No account IDs, sign-in links or billing screenshots included.
+aws-cli/2.44.8 Python/3.14.10 Windows/11 exe/AMD64
+aws configure get region --profile everydoor returned ap-south-1.
+aws agent-toolkit list-installed-skills --agent codex (filtered for aws-amplify)
+Registration: Codex / aws-amplify / .agents/skills/aws-amplify/SKILL.md
+SKILL.md reports version 3
+SKILL.md SHA256 14FF3D0279A0B3CD783EF6F13881CD97FBFE05A9FF7FE2BF0679A6974CFFF551
+The saved integrity transcript records an exact SKILL.md comparison to the AWS v3 download after newline normalization.
+Rechecked relative paths from the saved manifest and SHA256 membership against the local inventory.
+Expected files present: 99
+Hashes present: 100
+The extra file is .aws-skill-metadata. This is a local consistency check, not independent verification of each upstream file.
+Manually opened SKILL.md, then references/getting-started.md. Used its read-only authentication check.
+installed-skills.json 766ED68A6D9A9553A45EAF85A13A39E95485F303F6AA63B71F7066BD55431C4A
+integrity-check.txt E226BCDFF3CBDEBAE03E5E8C6D3BE0734351F01C999A744D1A87E8794E7A8AE5
+skill-metadata-v3.json D61B022D0596B5A226C7F811A064F28CE62CF332D396CCE40A5C7375DA78DF23
+skill-sha256.txt 7AD7B30F444AF33C192CDB690EF7417184DECFD8DDC9D03DB1C7015DCBF0BA2C

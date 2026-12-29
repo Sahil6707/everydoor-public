@@ -1,0 +1,5 @@
+{
+ "name": "everydoor",
+ "deploy": {"install":"npm ci","build":"npm run connected","output_directory":"site"},
+ "backend": {"auth":{"emailAndPassword":{"enabled":true}}}
+}
